@@ -1,0 +1,387 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+
+        B00000000000000000000001 = {isa = PBXNativeTarget; buildConfigurationList = B00000000000000000000002; buildPhases = (B00000000000000000000005,B00000000000000000000006,); buildRules = (); dependencies = (B00000000000000000000009,); name = DailyNoteUITests; productName = DailyNoteUITests; productReference = B00000000000000000000007; productType = "com.apple.product-type.bundle.ui-testing"; };
+        B00000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (B00000000000000000000003,B00000000000000000000004,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+        B00000000000000000000003 = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = cn.goodsilk.zzdoa.DailyNoteUITests; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; TEST_TARGET_NAME = ZizaiDui; TARGETED_DEVICE_FAMILY = 1; }; name = Debug; };
+        B00000000000000000000004 = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = cn.goodsilk.zzdoa.DailyNoteUITests; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; TEST_TARGET_NAME = ZizaiDui; TARGETED_DEVICE_FAMILY = 1; }; name = Release; };
+        B00000000000000000000005 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000008,); runOnlyForDeploymentPostprocessing = 0; };
+        B00000000000000000000006 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        B00000000000000000000007 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DailyNoteUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+        B00000000000000000000008 = {isa = PBXBuildFile; fileRef = B00000000000000000000011; };
+        B00000000000000000000009 = {isa = PBXTargetDependency; target = A00000000000000000000002; targetProxy = B00000000000000000000010; };
+        B00000000000000000000010 = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001; proxyType = 1; remoteGlobalIDString = A00000000000000000000002; remoteInfo = ZizaiDui; };
+        B00000000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UITests/DailyNoteLayoutTests.swift; sourceTree = "<group>"; };
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000017 /* App/ZizaiDuiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000013 /* App/ZizaiDuiApp.swift */; };
+		A00000000000000000000022 /* ZzdUI in Frameworks */ = {isa = PBXBuildFile; productRef = A00000000000000000000021 /* ZzdUI */; };
+		A00000000000000000000031 /* Assets in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000030; };
+		A00000000000000000000042 /* android.json in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000040; };
+		A00000000000000000000043 /* ios.json in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000041; };
+		A00000000000000000000046 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000045; };
+		A00000000000000000000051 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000052; };
+		A00000000000000000000053 /* VoiceShareInbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000054; };
+		A00000000000000000000055 /* VoiceShare.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A00000000000000000000056; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A00000000000000000000068 /* VoiceShareDelivery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000069; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A00000000000000000000057 = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001; proxyType = 1; remoteGlobalIDString = A00000000000000000000060; remoteInfo = VoiceShare; };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A00000000000000000000058 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (A00000000000000000000055, );
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000010 /* ZizaiDui.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ZizaiDui.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000013 /* App/ZizaiDuiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/ZizaiDuiApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000014 /* App/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = App/Info.plist; sourceTree = "<group>"; };
+		A00000000000000000000030 /* Assets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = App/Assets.xcassets; sourceTree = "<group>"; };
+		A00000000000000000000040 /* android.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../releases/android.json; sourceTree = "<group>"; };
+		A00000000000000000000041 /* ios.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../releases/ios.json; sourceTree = "<group>"; };
+		A00000000000000000000045 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = App/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A00000000000000000000052 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceShare/ShareViewController.swift; sourceTree = "<group>"; };
+		A00000000000000000000054 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/ZzdCore/VoiceShareInbox.swift; sourceTree = "<group>"; };
+		A00000000000000000000056 = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = VoiceShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000066 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = VoiceShare/Info.plist; sourceTree = "<group>"; };
+		A00000000000000000000067 = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App/VoiceShare.entitlements; sourceTree = "<group>"; };
+		A00000000000000000000069 /* VoiceShareDelivery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/ZzdCore/VoiceShareDelivery.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000022 /* ZzdUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000004 = {
+			isa = PBXGroup;
+			children = (
+                B00000000000000000000011,
+				A00000000000000000000013 /* App/ZizaiDuiApp.swift */,
+				A00000000000000000000014 /* App/Info.plist */,
+				A00000000000000000000030 /* Assets */,
+				A00000000000000000000040 /* android.json */,
+				A00000000000000000000041 /* ios.json */,
+				A00000000000000000000045 /* PrivacyInfo.xcprivacy */,
+				A00000000000000000000052 /* VoiceShare/ShareViewController.swift */,
+				A00000000000000000000054 /* Sources/ZzdCore/VoiceShareInbox.swift */,
+				A00000000000000000000069 /* Sources/ZzdCore/VoiceShareDelivery.swift */,
+				A00000000000000000000066 /* VoiceShare/Info.plist */,
+				A00000000000000000000067 /* App/VoiceShare.entitlements */,
+				A00000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000056 /* VoiceShare.appex */,
+				A00000000000000000000010 /* ZizaiDui.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000002 /* ZizaiDui */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000006 /* Build configuration list for PBXNativeTarget "ZizaiDui" */;
+			buildPhases = (
+				A00000000000000000000044 /* Validate release history */,
+				A00000000000000000000007 /* Sources */,
+				A00000000000000000000008 /* Frameworks */,
+				A00000000000000000000009 /* Resources */,
+				A00000000000000000000058 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (A00000000000000000000059 /* VoiceShare */, );
+			name = ZizaiDui;
+			packageProductDependencies = (
+				A00000000000000000000021 /* ZzdUI */,
+			);
+			productName = ZizaiDui;
+			productReference = A00000000000000000000010 /* ZizaiDui.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A00000000000000000000060 /* VoiceShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000061;
+			buildPhases = (A00000000000000000000062, );
+			buildRules = ();
+			dependencies = ();
+			name = VoiceShare;
+			productName = VoiceShare;
+			productReference = A00000000000000000000056;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					A00000000000000000000002 = {
+						CreatedOnToolsVersion = 26.0;
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = {com.apple.ApplicationGroups.iOS = {enabled = 1; }; com.apple.HealthKit = {enabled = 1; }; };
+					};
+					A00000000000000000000060 = {
+						CreatedOnToolsVersion = 27.1;
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = {com.apple.ApplicationGroups.iOS = {enabled = 1; }; };
+					};
+				};
+			};
+			buildConfigurationList = A00000000000000000000003 /* Build configuration list for PBXProject "ZizaiDui" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_Hans;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh_Hans,
+				en,
+				Base,
+			);
+			mainGroup = A00000000000000000000004;
+			packageReferences = (
+				A00000000000000000000020 /* XCLocalSwiftPackageReference "." */,
+			);
+			productRefGroup = A00000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+                B00000000000000000000001,
+				A00000000000000000000060 /* VoiceShare */,
+				A00000000000000000000002 /* ZizaiDui */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000031 /* Assets in Resources */,
+				A00000000000000000000042 /* android.json in Resources */,
+				A00000000000000000000043 /* ios.json in Resources */,
+				A00000000000000000000046 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A00000000000000000000044 /* Validate release history */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = ();
+			inputPaths = ("$(SRCROOT)/scripts/validate-release-history.py", "$(SRCROOT)/../releases/android.json", "$(SRCROOT)/../releases/ios.json", "$(SRCROOT)/ZizaiDui.xcodeproj/project.pbxproj");
+			name = "Validate release history";
+			outputPaths = ("$(DERIVED_FILE_DIR)/release-history.validated");
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/usr/bin/python3 \"$SRCROOT/scripts/validate-release-history.py\" --version \"$MARKETING_VERSION\" --build \"$CURRENT_PROJECT_VERSION\" --stamp \"$SCRIPT_OUTPUT_FILE_0\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000017 /* App/ZizaiDuiApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A00000000000000000000062 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (A00000000000000000000051, A00000000000000000000053, A00000000000000000000068, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A00000000000000000000059 = {isa = PBXTargetDependency; target = A00000000000000000000060; targetProxy = A00000000000000000000057; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A00000000000000000000012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A00000000000000000000015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = App/ZizaiDui.entitlements;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			CURRENT_PROJECT_VERSION = 65;
+				DEVELOPMENT_TEAM = 26G94BPY4A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			MARKETING_VERSION = 0.3.46;
+				PRODUCT_BUNDLE_IDENTIFIER = cn.goodsilk.zzdoa.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A00000000000000000000016 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = App/ZizaiDui.entitlements;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			CURRENT_PROJECT_VERSION = 65;
+				DEVELOPMENT_TEAM = 26G94BPY4A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			MARKETING_VERSION = 0.3.46;
+				PRODUCT_BUNDLE_IDENTIFIER = cn.goodsilk.zzdoa.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A00000000000000000000063 /* Debug VoiceShare */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = App/VoiceShare.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 65;
+				DEVELOPMENT_TEAM = 26G94BPY4A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VoiceShare/Info.plist;
+			MARKETING_VERSION = 0.3.46;
+				PRODUCT_BUNDLE_IDENTIFIER = cn.goodsilk.zzdoa.ios.VoiceShare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A00000000000000000000064 /* Release VoiceShare */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = App/VoiceShare.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 65;
+				DEVELOPMENT_TEAM = 26G94BPY4A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VoiceShare/Info.plist;
+			MARKETING_VERSION = 0.3.46;
+				PRODUCT_BUNDLE_IDENTIFIER = cn.goodsilk.zzdoa.ios.VoiceShare;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000003 /* Build configuration list for PBXProject "ZizaiDui" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000011 /* Debug */,
+				A00000000000000000000012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000006 /* Build configuration list for PBXNativeTarget "ZizaiDui" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000015 /* Debug */,
+				A00000000000000000000016 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000061 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (A00000000000000000000063, A00000000000000000000064, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A00000000000000000000020 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A00000000000000000000021 /* ZzdUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ZzdUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A00000000000000000000001 /* Project object */;
+}

@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ <application>
+  <!-- Static bridge rendering only; never included in release packages. -->
+  <activity android:name=".BridgePresentationFixtureActivity" android:exported="false"/>
+ </application>
+</manifest>

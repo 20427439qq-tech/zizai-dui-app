@@ -1,0 +1,11 @@
+package cn.goodsilk.zzdoa
+import org.junit.Test
+import org.junit.Assert.*
+class HomeworkLeaveTest {
+ @Test fun weeklySelectionUsesRequestedRange(){assertFalse("written_assignment" in leaveTypesForRange("2026-10-18","2026-10-18"));assertTrue("company_philosophy" in leaveTypesForRange("2026-10-18","2026-10-18"));assertTrue("written_assignment" in leaveTypesForRange("2026-10-14","2026-10-14"));assertFalse("company_philosophy" in leaveTypesForRange("2026-10-14","2026-10-14"));assertEquals(8,leaveTypesForRange("2026-10-14","2026-10-20").size)}
+ @Test fun sundaySharingIsAnIndependentLeaveOption(){assertTrue("weekly_sharing" in leaveTypesForRange("2026-10-25","2026-10-25"));assertFalse("weekly_sharing" in leaveTypesForRange("2026-10-24","2026-10-24"))}
+ @Test fun cutoffMovesStartAtExactlyBeijing22(){assertEquals("2026-10-24",minimumLeaveStart(java.time.Instant.parse("2026-10-24T13:59:59.999Z")).toString());assertEquals("2026-10-25",minimumLeaveStart(java.time.Instant.parse("2026-10-24T14:00:00Z")).toString());assertEquals("2026-10-25",minimumLeaveStart(java.time.Instant.parse("2026-10-24T16:00:00Z")).toString())}
+ @Test fun sharingExpiresThePreviousNightButPhilosophyRemainsAvailable(){val before=leaveOptions("2026-10-25","2026-10-25",java.time.Instant.parse("2026-10-24T13:59:59.999Z"));assertTrue(before.first{it.type=="weekly_sharing"}.enabled);val after=leaveOptions("2026-10-25","2026-10-25",java.time.Instant.parse("2026-10-24T14:00:00Z"));assertFalse(after.first{it.type=="weekly_sharing"}.enabled);assertTrue(after.first{it.type=="company_philosophy"}.enabled);assertFalse(leaveOptions("2026-10-25","2026-10-25",java.time.Instant.parse("2026-10-25T14:00:00Z")).any{it.enabled})}
+ @Test fun rangeCannotSilentlySkipAnExpiredSunday(){val now=java.time.Instant.parse("2026-10-24T14:00:00Z");assertFalse(leaveOptions("2026-10-25","2026-11-01",now).first{it.type=="weekly_sharing"}.enabled);assertTrue(leaveOptions("2026-10-26","2026-11-01",now).first{it.type=="weekly_sharing"}.enabled)}
+ @Test fun invalidDateAndReversedRangeDoNotOfferItems(){assertTrue(leaveTypesForRange("bad","2026-10-18").isEmpty());assertTrue(leaveTypesForRange("2026-10-19","2026-10-18").isEmpty());assertTrue(leaveTypesForRange("2026-10-18","2028-10-18").isEmpty());assertEquals(5,leaveTypesForRange("2026-10-19","2026-10-20").size)}
+}

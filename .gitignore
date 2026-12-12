@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+*.sqlite*
+*.p8
+*.p12
+*.mobileprovision
+*.jks
+*.keystore
+*.apk
+*.ipa
+android/.gradle/
+android/.kotlin/
+android/**/build/
+android/local.properties
+android/signing.properties

@@ -1,0 +1,6 @@
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+Signing.local.xcconfig
+.swiftpm/

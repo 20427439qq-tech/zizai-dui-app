@@ -1,0 +1,105 @@
+{
+  "format": "markdown",
+  "source": "## 乐捐**已到账**\n\n**金额：****1,000.00元**\n\n**当前余额：****12,800.00元**\n\n**状态：****已收款**\n\n- **工作计划****：**10月20日\n\n- **一万步****：**10月20日\n\n> @合成队友 感谢你的支持，让同行更有温度。",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "runs": [
+        {
+          "text": "乐捐"
+        },
+        {
+          "text": "已到账",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "runs": [
+        {
+          "text": "金额：",
+          "bold": true
+        },
+        {
+          "text": "1,000.00元",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "runs": [
+        {
+          "text": "当前余额：",
+          "bold": true
+        },
+        {
+          "text": "12,800.00元",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "runs": [
+        {
+          "text": "状态：",
+          "bold": true
+        },
+        {
+          "text": "已收款",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "marker": "•",
+      "runs": [
+        {
+          "text": "工作计划",
+          "bold": true
+        },
+        {
+          "text": "：",
+          "bold": true
+        },
+        {
+          "text": "10月20日"
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "marker": "•",
+      "runs": [
+        {
+          "text": "一万步",
+          "bold": true
+        },
+        {
+          "text": "：",
+          "bold": true
+        },
+        {
+          "text": "10月20日"
+        }
+      ]
+    },
+    {
+      "kind": "quote",
+      "runs": [
+        {
+          "text": "@合成队友",
+          "memberId": "synthetic-peer",
+          "name": "合成队友"
+        },
+        {
+          "text": " 感谢你的支持，让同行更有温度。"
+        }
+      ]
+    }
+  ]
+}

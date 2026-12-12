@@ -1,0 +1,10 @@
+import XCTest
+@testable import ZzdCore
+private final class ResumeVault:SessionVault,@unchecked Sendable{let data:Data;init()throws{data=try JSONSerialization.data(withJSONObject:["value":"synthetic","expires":Date().addingTimeInterval(3600).timeIntervalSinceReferenceDate])};func read()throws->Data?{data};func write(_ data:Data?)throws{}}
+private actor ResumeTransport:HTTPTransport{
+ var sent:[Data]=[]
+ func send(_ request:URLRequest,file:URL?)async throws->(Data,HTTPURLResponse){let path=request.url!.path;var value=JSON.object([:]);if path.hasSuffix("/auth/me"){value=JSON.body(["memberId":"owner","studentNo":"01","name":"Synthetic","csrfToken":"csrf"]).adding(["isTest":.bool(true)])}else if path.contains("/parts/1/"){let bytes=try Data(contentsOf:file!);sent.append(bytes);value=JSON.body(["status":"queued"])}else if path.hasSuffix("/transfer"){value=request.httpMethod=="POST" ? JSON.object(["status":.string("receiving"),"partSize":.integer(8),"partCount":.integer(2),"missingParts":.array([.integer(1)]),"receivedBytes":.integer(8)]) : JSON.body(["status":"archived"])}else{throw ClientError.invalidPath};return(try JSONEncoder().encode(value),HTTPURLResponse(url:request.url!,statusCode:200,httpVersion:nil,headerFields:nil)!)}
+}
+final class ResumableTransferTests:XCTestCase{
+ func testOnlyMissingTailIsUploadedAndOriginalRemains()async throws{let root=FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString);try FileManager.default.createDirectory(at:root,withIntermediateDirectories:true);defer{try? FileManager.default.removeItem(at:root)};let file=root.appendingPathComponent("video.bin");try Data("abcdefghijk".utf8).write(to:file);let transport=ResumeTransport(),api=APIClient(transport:transport,vault:try ResumeVault());_ = try await api.me();let context=try await api.context(for:"owner");try await ResumableTransfer.upload(api:api,path:"/mobile/attachments/one/transfer",file:file,context:context);let sent=await transport.sent;XCTAssertEqual(sent,[Data("ijk".utf8)]);XCTAssertEqual(try Data(contentsOf:file),Data("abcdefghijk".utf8))}
+}
